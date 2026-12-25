@@ -1,12 +1,26 @@
-# 🍯🔐 T-Pot-Honeypot-Lab 🔐🍯
-Creation and exploitation of a T-Pot honeypot test environment
+# T-Pot Honeypot Lab
 
-Original project URL: https://github.com/telekom-security/tpotce
+![License](https://img.shields.io/badge/license-MIT-green)
+![Type](https://img.shields.io/badge/tipo-laboratorio-556B2F)
+![Honeypot](https://img.shields.io/badge/T--Pot-honeypot-E20074)
+![Version](https://img.shields.io/badge/version-1.0.0-blue)
 
+Creación y explotación de un **entorno de pruebas honeypot basado en T-Pot**, documentado en un informe PDF.
 
+## Contenido
 
-## Screenshots 📸
+El repositorio recoge un documento que describe el montaje de un laboratorio con T-Pot (la plataforma multi-honeypot de Telekom Security), la generación de tráfico de ataque contra él y el análisis de los eventos capturados a través de sus paneles.
 
-![App Screenshot](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiXADxS7blqQRhoz8XvhmUWH-dYSYDButriMnaiImVofjt-l-4rDn4x1FrFcYkClAdOMhJ9Kv_AlMY5mk17EDW72BQGSmBbFa_RH1axzd-9bwBSJgn-2T2uxyowJrUjflENbJi0T-xxhSU/s370/Screenshot_2021-01-30+telekom-security+tpotce.png)
+## Uso
 
-![App Screenshot](https://i0.wp.com/haroldmansfield.com/wp-content/uploads/2024/05/T-POT_5days.png?fit=2169%2C1253&ssl=1)
+Abre el PDF incluido en el repositorio para consultar el laboratorio completo, con capturas y conclusiones.
+
+## Referencias
+
+- Proyecto original T-Pot: <https://github.com/telekom-security/tpotce>
+
+---
+
+## Licencia
+
+Distribuido bajo licencia [MIT](LICENSE). © 2026 Miguel Ángel Roldán de Haro ([Mayky23](https://github.com/Mayky23)).
